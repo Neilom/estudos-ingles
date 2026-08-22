@@ -211,7 +211,7 @@ inglês exige past simple, e vice-versa).
 | 6 | *I was knowing the root cause already.* | **I already knew the root cause.** | `know` é state verb: "We usually use the simple form rather than the continuous form of state verbs" (Cambridge). Mesma coisa com `own`, `belong`, `depend`, `mean`, `need`. |
 | 7 | *The service was depending on the legacy token.* | **The service depended on the legacy token.** | Idem: verbo de estado. |
 | 8 | *I debugging the worker when the alert fired.* | **I was debugging the worker when the alert fired.** | O auxiliar `was/were` é obrigatório; o português dispensa auxiliar ("eu debugava"), o inglês não. |
-| 9 | *The workers was retrying.* / *The retry was happening in the workers were failing.* | **The workers were retrying.** | Concordância: `were` para you/we/they e sujeitos plurais; `was` para I/she/he/it. |
+| 9 | *The workers was retrying.* | **The workers were retrying.** | Concordância: `were` para you/we/they e sujeitos plurais; `was` para I/she/he/it. |
 | 10 | *Did you were working on the migration?* | **Were you working on the migration?** | Pergunta no continuous se faz invertendo `was/were`, nunca com `did`. |
 | 11 | *I was commiting / comitting the fix.* | **I was committing the fix.** | `commit` = vogal + consoante única com última sílaba tônica → dobra: `committing`. Cambridge lista `commit → committing` e o erro *comited*. |
 | 12 | *We were comeing back to the old config.* | **We were coming back to the old config.** | Verbo em `-e` perde o `-e`: `come → coming` (Cambridge: "Don't write 'comming' or 'comeing', write coming"). |

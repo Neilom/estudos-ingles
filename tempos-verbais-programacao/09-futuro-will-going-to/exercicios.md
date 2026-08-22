@@ -81,7 +81,7 @@ Reescreva em inglês adequado para uma descrição de PR.
 Traduza as três frases, escolhendo a forma de futuro apropriada para cada uma:
 
 1. "Vamos migrar o cluster para o Kubernetes 1.32 no próximo trimestre." (decidido na reunião de planejamento)
-2. "Amanhã de manhã eu paro com a Ana no refactor de autenticação." (já combinado com a Ana)
+2. "Amanhã de manhã eu pareio com a Ana no refactor de autenticação." (já combinado com a Ana)
 3. "O suporte ao Node 18 termina em abril." (fato de calendário publicado pelo projeto)
 
 ---

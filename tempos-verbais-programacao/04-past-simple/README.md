@@ -110,7 +110,7 @@ O past simple é o tempo verbal do **"o que eu fiz ontem"**: é com ele que voc�
 **Quando NÃO dobrar** (Cambridge, *Spelling: doubling consonants*):
 - se a palavra termina em **duas consoantes escritas**: `export → exported`, `insist → insisted`, `lift → lifted` → dev: `mount → mounted`, `restart → restarted`, `commit`? não: termina em uma consoante — cai na regra da sílaba tônica acima;
 - se há **duas vogais escritas juntas**: `rained`, `repeated` → dev: `deploy → deployed`, `stream → streamed`, `queue → queued`;
-- e atenção BrE/AmE: Cambridge registra que palavras com mais de duas sílabas terminadas em `l` dobram mesmo sem tônica final (`labelling`, `travelling`, `programmed`) e que "in American English the single consonant spelling is usually more common: labeling, traveler".
+- e atenção BrE/AmE: Cambridge registra que palavras de duas ou mais sílabas terminadas em `l` dobram mesmo sem tônica final (`labelling`, `travelling`) e que "in American English the single consonant spelling is usually more common: labeling, traveler".
 
 ### Pronúncia do `-ed`: 3 possibilidades
 
@@ -198,7 +198,7 @@ Formas de `used to` (Cambridge, *Used to*):
 | # | Contexto | Inglês | Português |
 | --- | --- | --- | --- |
 | 1 | Daily standup — o que fiz | **Yesterday I finished** the retry logic for the webhook consumer. | Ontem eu terminei a lógica de retry do consumidor de webhook. |
-| 2 | Daily standup — o que fiz | **Yesterday I picked up** SAL-1423 and **split** it into two smaller PRs. | Ontem eu peguei a SAL-1423 e a dividi em dois PRs menores. |
+| 2 | Daily standup — o que fiz | **Yesterday I picked up** PROJ-1423 and **split** it into two smaller PRs. | Ontem eu peguei a PROJ-1423 e a dividi em dois PRs menores. |
 | 3 | Daily standup — negativa | **I didn't finish** the migration script — **I ran into** a lock timeout on the `users` table. | Não terminei o script de migração — bati num lock timeout na tabela `users`. |
 | 4 | Daily standup — blocker | **I got blocked** because staging **was** down for about two hours. | Fiquei travado porque o staging ficou fora do ar por umas duas horas. |
 | 5 | Daily standup — pair programming | **I paired** with Ana on the caching layer and we **shipped** it to staging. | Fiz par com a Ana na camada de cache e subimos para o staging. |

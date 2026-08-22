@@ -188,7 +188,7 @@ Consequência prática: depois de `do/does/don't/doesn't` o verbo principal fica
 | # | Contexto | Inglês | Português |
 |---|---|---|---|
 | 1 | docs | *The API **returns** `429 Too Many Requests` when the rate limit is exceeded.* | A API retorna `429 Too Many Requests` quando o limite de requisições é excedido. |
-| 2 | comentário de código | *This function **mutates** the input array, so **pass** a copy if you need the original.* | Esta função altera o array de entrada, então passe uma copia se você precisar do original. |
+| 2 | comentário de código | *This function **mutates** the input array, so **pass** a copy if you need the original.* | Esta função altera o array de entrada, então passe uma cópia se você precisar do original. |
 | 3 | docs | *The response body **contains** a `next_cursor` field when there **are** more pages.* | O corpo da resposta contém um campo `next_cursor` quando há mais páginas. |
 | 4 | docs | *`--dry-run` **does not** **write** anything to disk.* | `--dry-run` não escreve nada em disco. |
 | 5 | docs / arquitetura | *First the client **sends** the request to the gateway, then the worker **picks up** the job from the queue and **writes** the result to S3.* | Primeiro o cliente envia a requisição para o gateway, depois o worker pega o job da fila e escreve o resultado no S3. |
@@ -198,7 +198,7 @@ Consequência prática: depois de `do/does/don't/doesn't` o verbo principal fica
 | 9 | code review | *Nit: this value **never** **changes**, so it **belongs** in a constant.* | Detalhe: esse valor nunca muda, então ele deveria ser uma constante. |
 | 10 | PR (descrição) | *This PR **adds** an exponential backoff and **removes** the manual cache invalidation.* | Este PR adiciona um backoff exponencial e remove a invalidação manual de cache. |
 | 11 | changelog | *The CLI now **reads** credentials from the environment instead of `~/.config`.* | A CLI agora lê as credenciais do ambiente em vez de `~/.config`. |
-| 12 | incidente | *Checkout **returns** 500 for every request to `/v1/orders`; the read path **is** unaffected.* | O checkout retorna 500 para toda requisição em `/v1/orders`; o caminho de leitura não é afetado. |
+| 12 | bug report (comportamento reproduzível) | *Checkout **returns** 500 for every request to `/v1/orders`; the read path **is** unaffected.* | O checkout retorna 500 para toda requisição em `/v1/orders`; o caminho de leitura não é afetado. |
 | 13 | post-mortem | *Under load, the connection pool **saturates** and every new request **waits** for a free connection.* | Sob carga, o pool de conexões satura e cada nova requisição espera por uma conexão livre. |
 | 14 | standup | *I **usually** **review** PRs right after standup, so **ping** me if yours **is** urgent.* | Eu geralmente reviso PRs logo depois da daily, então me chame se o seu for urgente. |
 | 15 | standup | *It **depends** on the schema change, so I **don't** **start** until that PR **is** merged.* | Depende da mudança de schema, então eu não começo até aquele PR ser mergeado. |

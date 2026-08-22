@@ -210,7 +210,7 @@ Regra prática: **cronograma que existe independente de você → present simple
 | 7 | We **'re going to migrate** the cluster next quarter. | Planejamento de sprint / roadmap — plano decidido | Vamos migrar o cluster no próximo trimestre. |
 | 8 | This query **is going to time out** on the prod dataset. | Code review — previsão com evidência | Essa query vai dar timeout no dataset de produção. |
 | 9 | Heads-up: **we're deploying** on Thursday at 10:00 UTC. | Slack `#deploys` — arranjo agendado | Aviso: subimos na quinta às 10:00 UTC. |
-| 10 | **I'm pairing** with Ana on the auth refactor tomorrow morning. | Daily — arranjo agendado | Amanhã de manhã eu paro com a Ana no refactor de auth. |
+| 10 | **I'm pairing** with Ana on the auth refactor tomorrow morning. | Daily — arranjo agendado | Amanhã de manhã eu pareio com a Ana no refactor de auth. |
 | 11 | The sprint **starts** on Monday and **ends** on the 19th. | Planejamento — cronograma fixo | A sprint começa na segunda e termina no dia 19. |
 | 12 | Standup **is** at 9:30, the retro **is** right after. | Slack — agenda fixa | A daily é 9:30, a retro é logo depois. |
 | 13 | Code freeze **begins** on the 14th, so this **won't** make the release. | Comunicação de release | O code freeze começa no dia 14, então isso não entra nessa release. |

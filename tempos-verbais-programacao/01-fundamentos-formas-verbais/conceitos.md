@@ -96,7 +96,7 @@ Apenas o verbo, sem auxiliar de aspecto. Apresenta o evento como fato, rotina ou
 
 **continuous aspect** (também **progressive**) — *aspecto contínuo / progressivo*
 `be` + `-ing` form. Evento em progresso, estado temporário, mudança gradual ou arranjo futuro já combinado.
-`Latency **is climbing** since the last deploy.`
+`Latency **is climbing** on the checkout endpoint.`
 
 **perfect aspect** — *aspecto perfeito*
 `have` + past participle. Liga um evento anterior a um ponto de referência, sem datar o evento.

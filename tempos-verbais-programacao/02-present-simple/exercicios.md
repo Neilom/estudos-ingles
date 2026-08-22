@@ -23,10 +23,10 @@ Use o present simple dos verbos entre parênteses.
 
 > `This helper don't validate the input, and it doesn't returns an error either.`
 
-## 4. Complete com `do` ou `does` (ou deixe em branco se não couber auxiliar) — Slack
+## 4. Complete com `do` ou `does` (ou, se não couber auxiliar, conjugue o verbo entre parênteses) — Slack
 
 - a) ______ the worker retry on 5xx?
-- b) Who ______ own the payments service?
+- b) Who ______ (own) the payments service?
 - c) ______ you know why the build ______ not fail locally?
 - d) Why ______ the migration take so long on staging?
 
@@ -100,7 +100,7 @@ Dois erros clássicos numa frase:
 - `don't` → **`doesn't`**: o sujeito é `this helper` (= `it`), terceira pessoa do singular ([British Council](https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/present-simple)).
 - `doesn't returns` → **`doesn't return`**: depois de `do/does`, o verbo principal fica na forma base. O `-s` já está no auxiliar (`does`); marcá-lo duas vezes é erro.
 
-## 4. Respostas: **a) Does · b) — (sem auxiliar) · c) Do … does · d) does**
+## 4. Respostas: **a) Does · b) owns (sem auxiliar) · c) Do … does · d) does**
 
 - **a)** `the worker` = `it` → **Does** the worker **retry**…? (verbo na forma base).
 - **b)** `who` é o **sujeito** da pergunta, então não se usa `do/does` e o verbo leva `-s`: **Who owns the payments service?** British Council: *Who **lives** in London?*. Escrever *Who does own…* só é aceitável como ênfase enfática, não como pergunta neutra.

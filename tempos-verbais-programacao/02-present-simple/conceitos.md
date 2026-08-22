@@ -61,7 +61,7 @@ Primeiro e último item da oração. `sometimes` e `often` aceitam posição ini
 > ***Sometimes** the cache returns stale data.* / *We don't hit this path **very often**.*
 
 **state verb (stative verb)** · *verbo de estado*
-Verbo que descreve estado, não ação, e normalmente não aparece no continuous: `know, suppose, think, understand, like, hate, respect, smell, taste, consist, contain, last, promise, swear` ([Cambridge](https://dictionary.cambridge.org/grammar/british-grammar/present-simple-or-present-continuous)).
+Verbo que descreve estado, não ação, e normalmente não aparece no continuous: `know, suppose, think, understand, like, hate, smell, taste, consist, contain, last, promise, swear` ([Cambridge](https://dictionary.cambridge.org/grammar/british-grammar/present-simple-or-present-continuous)).
 > *The payload **contains** two required fields.* (não *is containing*)
 
 **dynamic verb** · *verbo dinâmico (de ação)*

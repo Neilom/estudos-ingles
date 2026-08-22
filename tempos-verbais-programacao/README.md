@@ -95,7 +95,7 @@ qualitativas e explicitamente marcadas como observação de uso, não como dado 
 |---------|--------|
 | `02-present-simple/README.md:148` e `referencias.md:28` | A regra geral "`-o` → `-es`" não existe no Cambridge; `echoes` foi atestado por verbete de dicionário |
 | `03-present-continuous/README.md:133,136` | Regra `-ie → -ying` e casos de sílaba átona não enunciados na página consultada; `refactor → refactoring` e `tie → tying` por analogia |
-| `05-past-continuous/README.md:152` | `queueing`/`queuing` e `cancelling`/`canceling` não aparecem na página de regras do Cambridge |
+| `05-past-continuous/README.md:149,152` | `queueing`/`queuing` e `cancelling`/`canceling` não aparecem na página de regras do Cambridge |
 | `05-past-continuous/README.md:173` | `at the time` não é classificado como conjunção por nenhuma fonte (Cambridge registra como *phrase*) |
 | `08-past-perfect/README.md:99` | Não há regra explícita de `after` + past perfect (Cambridge só ilustra `after` + past simple nas duas orações) |
 | `11-voz-passiva/README.md:206` e `referencias.md:43` | Nenhuma fonte declara explicitamente que `will be being + PP` não existe — a recomendação de evitar vem da ausência na tabela |

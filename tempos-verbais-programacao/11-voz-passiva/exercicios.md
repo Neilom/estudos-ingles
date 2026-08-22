@@ -19,7 +19,7 @@ d) The token **got validated** before the request **got forwarded** to the upstr
 
 O post-mortem do incidente de ontem precisa registrar o gatilho **sem apontar a pessoa**. Escolha a melhor frase:
 
-a) Ana pushed a misconfigured feature flag to production at 14:02 UTC.
+a) Kim pushed a misconfigured feature flag to production at 14:02 UTC.
 b) A misconfigured feature flag **was pushed** to production at 14:02 UTC.
 c) A misconfigured feature flag **was push** to production at 14:02 UTC.
 d) Someone **has pushed** a misconfigured feature flag to production at 14:02 UTC.
@@ -174,7 +174,7 @@ e) `Every write request must be signed with an idempotency key.` — modal passi
 Ativa: `We will review the alert routing and update the runbook before the next release.`
 
 Num **action item** de post-mortem, nenhuma das duas serve como está: o item precisa de dono e prazo.
-Escreva `@leo will review the alert routing (due Friday)` e `@ana will update the runbook (due Friday)`.
+Escreva `@sam will review the alert routing (due Friday)` e `@kim will update the runbook (due Friday)`.
 Esse é o caso clássico de "quando NÃO usar a passiva": ela esconde a responsabilidade que é justamente a
 informação essencial do follow-up.
 

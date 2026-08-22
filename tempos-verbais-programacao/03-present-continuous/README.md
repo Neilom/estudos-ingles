@@ -52,7 +52,7 @@ Se você participa de uma daily em inglês, 80% do que você fala sobre você me
 
 **Definição.** Processo gradual de aumento, queda ou melhora. Cambridge: *change* — "to talk about a gradual change" (`the economic situation is improving`).
 
-**Quando usar.** É o tempo dos gráficos e dos post-mortems: `Latency is increasing on the checkout endpoint.` `The queue is growing.` `Error rate is dropping since the rollback.` `Memory usage is climbing steadily.`
+**Quando usar.** É o tempo dos gráficos e dos post-mortems: `Latency is increasing on the checkout endpoint.` `The queue is growing.` `Error rate is dropping after the rollback.` `Memory usage is climbing steadily.`
 
 **Quando NÃO usar.** Para o valor estável, sem movimento: `p99 latency is 180 ms` / `the queue holds ~2k messages` (estado, não tendência).
 
@@ -114,8 +114,8 @@ Cambridge (*Present continuous: form*) registra que "We use the short form more 
 | **+** `you / we / they` | `you are working` | `you're working` |
 | **+** `he / she / it` | `she is working` | `she's working` |
 | **−** `I` | `I am not working` | `I'm not working` |
-| **−** `you / we / they` | `you are not working` | `you're not` **ou** `you aren't working` |
-| **−** `he / she / it` | `she is not working` | `she's not` **ou** `she isn't working` |
+| **−** `you / we / they` | `you are not working` | `you're not working` **ou** `you aren't working` |
+| **−** `he / she / it` | `she is not working` | `she's not working` **ou** `she isn't working` |
 | **?** | `Am I / Are you / Is she working?` | (sem contração no início) |
 | **? −** | `Am I not working?` / `Is she not working?` | `Aren't I working?` / `Isn't she working?` |
 
@@ -130,8 +130,8 @@ Todas as regras e os exemplos-âncora abaixo vêm de Cambridge, *Present continu
 | **1.** Padrão: só acrescenta `-ing` | `eat → eating`, `order → ordering`, `fix → fixing`, `play → playing`, `do → doing`, `go → going`, `be → being` (Cambridge) | `deploy → deploying` (Oxford), `test → testing`, `build → building`, `review → reviewing` |
 | **2.** Verbo termina em `-e` mudo: tira o `-e` e acrescenta `-ing` | `move → moving`, `face → facing`, `come → coming` (Cambridge); `have → having`, `give → giving`, `arrive → arriving`, `close → closing` (Cambridge, *Common verb ending mistakes*) | `merge → merging`, `release → releasing`, `migrate → migrating` (todos atestados no Oxford), `write → writing`, `make → making` |
 | **3.** Vogal + **uma** consoante final **e última sílaba tônica**: dobra a consoante | `commit → committing`, `prefer → preferring`, `rub → rubbing` (Cambridge); `plan → planning`, `stop → stopping`, `occur → occurring`, `admit → admitting`, `permit → permitting` (Cambridge, *Common verb ending mistakes*) | `run → running`, `set → setting` (ambos atestados no Oxford); `debug → debugging`, `log → logging`, `ship → shipping` (formas atestadas nos verbetes do Cambridge Dictionary) |
-| **4.** Mesma terminação, mas última sílaba **átona**: **não** dobra | `cover → covering`, `remember → remembering` (Cambridge); `develop → developing`, `happen → happening`, `open → opening` (Cambridge, *Common verb ending mistakes*) | `monitor → monitoring` (Oxford), `trigger → triggering` (Oxford), `refactor → refactoring` ⚠️ verificar — não encontrei verbete oficial para *refactor*; a forma segue a regra 4 por analogia com *monitor/refer→referring* (tônica não final) |
-| **5.** Verbo termina em vogal + `l`: dobra o `l` | `travel → travelling`, `control → controlling` (Cambridge). Cambridge anota: "American English spelling is *traveling*"; Oxford registra `cancelling` (BrE) e `canceling` (US English) | `cancel → cancelling` / `canceling`, `roll back → rolling back` |
+| **4.** Mesma terminação, mas última sílaba **átona**: **não** dobra | `cover → covering`, `remember → remembering` (Cambridge); `develop → developing`, `happen → happening`, `open → opening` (Cambridge, *Common verb ending mistakes*) | `monitor → monitoring` (Oxford), `trigger → triggering` (Oxford), `refactor → refactoring` ⚠️ verificar — não encontrei verbete oficial para *refactor*; a forma segue a regra 4 por analogia com *monitor* e *trigger* (tônica não final) |
+| **5.** Verbo termina em vogal + `l`: dobra o `l` | `travel → travelling`, `control → controlling` (Cambridge). Cambridge anota: "American English spelling is *traveling*"; Oxford registra `cancelling` (BrE) e `canceling` (US English) | `cancel → cancelling` / `canceling` |
 | **6.** Verbo termina em `-y`: o `y` **fica** | `cry → crying` (Cambridge), `study → studying`, `try → trying` (Cambridge, *Common verb ending mistakes*) | `deploy → deploying`, `retry → retrying`, `apply → applying`, `query → querying` |
 | **7.** Verbo termina em `-ie`: vira `-ying` | Não há regra enunciada na página de Cambridge consultada, mas os verbetes do Oxford registram `lie → lying` e `die → dying` | `die → dying` (`the connection is dying`), `tie → tying` ⚠️ verificar — forma de *tie* não confirmada em verbete consultado |
 
@@ -176,7 +176,7 @@ Duas ressalvas registradas nas fontes, não invente além delas:
 | 15 | Pair programming | Hold on, **I'm sharing** my screen. | Espera, estou compartilhando minha tela. |
 | 16 | Slack (reclamação, `always`) | CI **is always failing** on Fridays. | O CI está sempre quebrando nas sextas. |
 | 17 | Entrevista técnica | Right now **I'm leading** the migration from REST to gRPC on two services. | Neste momento estou liderando a migração de REST para gRPC em dois serviços. |
-| 18 | Post-mortem | Error rate **is dropping** steadily since the rollback at 14:20. | A taxa de erro está caindo de forma constante desde o rollback às 14:20. |
+| 18 | Post-mortem | Error rate **is dropping** steadily after the rollback at 14:20. | A taxa de erro está caindo de forma constante depois do rollback às 14:20. |
 
 ## Pegadinhas
 

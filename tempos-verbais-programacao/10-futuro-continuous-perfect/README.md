@@ -57,8 +57,8 @@ Todo compromisso de time de engenharia tem uma data de corte: "até sexta o back
 
 | Forma | Afirmativa | Negativa | Interrogativa | Fonte |
 |---|---|---|---|---|
-| **Future continuous** | `will` / `shall` + `be` + `-ing`: *I will be working* / *I'll be working* | `will not` / `won't be working` | `Will … be working?` / negativa-interrogativa `Won't … be working?` | Cambridge, *Future continuous (I will be working)* |
-| **Future perfect simple** | `will` / `shall` + `have` + `-ed` form (past participle): *I will have worked* / *I'll have worked* | `will not have worked` / `won't have worked` / `shall not` / `shan't have worked` | `Will … have worked?` / `Won't … have worked?` | Cambridge, *Future perfect simple (I will have worked eight hours)* |
+| **Future continuous** | `will` / `shall` + `be` + `-ing`: *I will be working* / *I'll be working* | `will not be working` / `won't be working` | `Will … be working?` / negativa-interrogativa `Won't … be working?` | Cambridge, *Future continuous (I will be working)* |
+| **Future perfect simple** | `will` / `shall` + `have` + `-ed` form (past participle): *I will have worked* / *I'll have worked* | `will not have worked` / `won't have worked` / `shall not have worked` / `shan't have worked` | `Will … have worked?` / `Won't … have worked?` | Cambridge, *Future perfect simple (I will have worked eight hours)* |
 | **Future perfect continuous** | `will` / `shall` + `have been` + `-ing`: *I will have been working* / *I'll have been working* | `will not have been working` / `won't have been working` / `shan't have been working` | `Will … have been working?` / `Won't … have been working?` | Cambridge, *Future perfect continuous (I will have been working here ten years)* |
 
 Notas oficiais sobre `shall` e contrações:

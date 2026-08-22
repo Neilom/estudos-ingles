@@ -143,8 +143,8 @@ Sem ele, seu daily e seus incident updates soam como se nada estivesse acontecen
    *A latência p99 vem subindo aos poucos nos últimos três dias.*
 7. **Falha recorrente (relato repetido)** — `The nightly ETL job has been failing every night since the schema change.`
    *O job de ETL noturno está falhando toda noite desde a mudança de schema.*
-8. **Ambiente instável (Slack)** — `Staging has been flaky since we bumped the Node version.`
-   *O staging está instável desde que subimos a versão do Node.*
+8. **Ambiente instável (Slack)** — `Staging has been failing intermittently since we bumped the Node version.`
+   *O staging está falhando de forma intermitente desde que subimos a versão do Node.*
 9. **Alertas ausentes (incidente)** — `We haven't been getting any alerts, so the pager rules are probably misconfigured.`
    *Não estamos recebendo alerta nenhum, então as regras de plantão provavelmente estão mal configuradas.*
 10. **Pair programming / debugging junto** — `Have you been watching the memory graphs? Heap usage has been climbing since the deploy.`

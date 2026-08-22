@@ -72,7 +72,7 @@ did them."
 
 **Quando NÃO usar.** Quando o leitor precisa saber quem faz a ação para conseguir agir (runbook, atribuição
 de tarefa, follow-up de post-mortem). `The migration will be run tonight` não diz quem roda; num action item
-escreva `@ana will run the migration tonight`.
+escreva `@kim will run the migration tonight`.
 
 ### 4. `by + agente` (e `with + instrumento`)
 
@@ -99,7 +99,7 @@ Nunca use `by` só para "completar" a frase — passiva com agente redundante (`
 
 | Situação | Passiva problemática | Melhor |
 |---|---|---|
-| Action item de post-mortem sem dono | `The alert routing will be reviewed.` | `@leo will review the alert routing by Friday.` |
+| Action item de post-mortem sem dono | `The alert routing will be reviewed.` | `@sam will review the alert routing by Friday.` |
 | Doc de API onde importa quem chama | `The token must be refreshed.` (o cliente? o servidor?) | `The client must refresh the token every 30 minutes.` |
 | Frase que apaga o erro de propósito | `Mistakes were made.` | `We shipped a config change without review.` |
 | Ativa mais curta e igualmente neutra | `A retry is performed by the worker.` | `The worker retries the request.` |
@@ -148,7 +148,7 @@ não vira passiva.
 |---|---|---|
 | The gateway validates the token. | The token is validated (by the gateway). | Ativa: o gateway é o assunto. Passiva: o token e o *fato* da validação; o gateway pode ser omitido. |
 | We removed three deprecated endpoints. | Three deprecated endpoints were removed. | Ativa: "nós", o time, agimos. Passiva: o changelog fala do produto, não do time — padrão de release notes. |
-| Ana pushed a misconfigured flag to production. | A misconfigured flag was pushed to production. | Ativa: nomeia a pessoa. Passiva: descreve o evento — base do post-mortem blameless. |
+| Kim pushed a misconfigured flag to production. | A misconfigured flag was pushed to production. | Ativa: nomeia a pessoa. Passiva: descreve o evento — base do post-mortem blameless. |
 | The scheduler retries failed jobs every 5 minutes. | Failed jobs are retried every 5 minutes. | Ativa: o componente. Passiva: a garantia de comportamento (o que o usuário da API precisa saber). |
 | Someone has already fixed this in `main`. | This has already been fixed in `main`. | Ativa: exige um agente vago (`someone`). Passiva: elimina o agente vago — mais limpo. |
 | You should extract this into a helper. | This should be extracted into a helper. | Ativa: aponta o autor do PR (pode soar duro). Passiva: foca no código — tom padrão de code review. |
@@ -253,7 +253,7 @@ PP = past participle (`-ed` form): `deployed`, `cached`, `validated`, `written`,
 | 10 | Post-mortem — past perfect | The rollback took 20 minutes because the runbook **had not been updated** after the last migration. | O rollback levou 20 minutos porque o runbook não tinha sido atualizado depois da última migração. |
 | 11 | Post-mortem — past continuous | The read replica **was being rebuilt** when the traffic spike hit. | A réplica de leitura estava sendo reconstruída quando o pico de tráfego chegou. |
 | 12 | Post-mortem — reporting verb passivo | The regression **is believed to be caused** by a race condition in the retry logic. | Acredita-se que a regressão seja causada por uma condição de corrida na lógica de retry. |
-| 13 | Post-mortem — action item (com dono, ativo de propósito) | Follow-up: the alert routing **will be reviewed** — owner: @leo, due Friday. | Follow-up: o roteamento de alertas será revisado — responsável: @leo, prazo sexta. |
+| 13 | Post-mortem — action item (com dono, ativo de propósito) | Follow-up: **@sam will review** the alert routing by Friday. | Follow-up: @sam vai revisar o roteamento de alertas até sexta. |
 | 14 | Code review | This block **should be extracted** into a helper so it **can be unit-tested** in isolation. | Esse bloco deveria ser extraído para um helper para poder ser testado unitariamente em isolamento. |
 | 15 | Code review | Nit: the error **is swallowed** here — it **should be logged** with the request ID. | Detalhe: o erro está sendo engolido aqui — deveria ser logado com o request ID. |
 | 16 | Descrição de PR | The flaky test **was rewritten** to use fake timers; no production code **has been changed**. | O teste instável foi reescrito para usar fake timers; nenhum código de produção foi alterado. |
@@ -280,7 +280,7 @@ PP = past participle (`-ed` form): `deployed`, `cached`, `validated`, `written`,
 | `by` para instrumento/ferramenta genérica | The rows were deleted **by** a hammer-style SQL script. | The rows were deleted **with** a one-off SQL script. | Cambridge usa `with` para instrumento: `The door was smashed open with a hammer.` ⚠️ verificar: para componentes de software (`by the gateway` x `with a cron job`) as fontes consultadas não dão regra específica — `by` é seguro quando o componente é tratado como agente. |
 | Agente redundante | The bug **was fixed by us** in the last sprint. | **We fixed** the bug in the last sprint. | Se o agente é `we` e importa, o ativo é mais curto e mais claro. |
 | Get-passive em texto formal | Per the post-mortem, the deploy **got reverted** at 15:10. | Per the post-mortem, the deploy **was reverted** at 15:10. | Cambridge: get-passive é "especially in informal speaking". |
-| Passiva que apaga o dono do action item | The alert routing **will be reviewed**. (num follow-up, sem dono) | **@leo will review** the alert routing by Friday. | Action item precisa de responsável; a passiva aqui esconde a informação essencial. |
+| Passiva que apaga o dono do action item | The alert routing **will be reviewed**. (num follow-up, sem dono) | **@sam will review** the alert routing by Friday. | Action item precisa de responsável; a passiva aqui esconde a informação essencial. |
 | Traduzir "foi + verbo" sempre como passiva | The service **was gone down**. | The service **went down**. | Em PT "foi" às vezes é só passado; `go down` é intransitivo. |
 
 ## Checklist de domínio

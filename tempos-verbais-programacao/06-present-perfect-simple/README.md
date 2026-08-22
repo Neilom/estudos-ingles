@@ -129,9 +129,9 @@ Também: em negativa, AmE usa `in + período` onde BrE prefere `for`
 | **for x since** | `for` = **período** de tempo; `since` = **ponto** de partida no tempo | `for three years`, `for two sprints` / `since 2023`, `since Monday`, `since I joined` | `since three years` ✗ / `for 2023` ✗ |
 | **already x yet** | `already` = aconteceu (às vezes antes do esperado); `yet` = esperado mas não aconteceu | `I've already deployed it.` / `I haven't deployed it yet.` | `I've deployed it yet.` ✗ (afirmativa com `yet` não funciona nesse sentido) |
 | **yet x still** | `yet` = ainda não, neutro; `still` + negativa = já devia ter mudado (impaciência) | `The CI hasn't finished yet.` / `The CI still hasn't finished.` | — |
-| **already x still** | `already` = já ocorreu; `still` = continua sendo verdade | `The bug has already been fixed.` / `The bug is still open.` | `The bug has yet been fixed.` ✗ |
+| **already x still** | `already` = já ocorreu; `still` = continua sendo verdade | `The bug has already been fixed.` / `The bug is still open.` | `The bug has still been fixed.` ✗ |
 | **ever x never** | `ever` = pergunta / superlativo; `never` = negativa | `Have you ever used it?` / `I've never used it.` | `I've ever used it.` ✗ |
-| **have been x have gone** | `have been to` = foi e voltou; `have gone to` = foi e não voltou | `I've been to the on-call rotation before.` / `She's gone to the client's office.` | — |
+| **have been x have gone** | `have been to` = foi e voltou; `have gone to` = foi e não voltou | `I've been to the datacenter twice.` / `She's gone to the client's office.` | — |
 
 ## Números e limites
 
@@ -149,7 +149,7 @@ Também: em negativa, AmE usa `in + período` onde BrE prefere `for`
 | Marcadores **compatíveis** | `just`, `only just`, `recently`, `already`, `yet` (pergunta/negativa), `ever` (pergunta), `never`, `before`, `in my life`, `so far`, `up to now`, `until now`, `since`, `for`, `How long…?`, `the first time`, `today`, `this week/month/year` | Cambridge, *Present perfect simple: uses*; British Council, *Present perfect* |
 | Marcadores **incompatíveis** | `yesterday`, `last week/month/year`, `in 2017` (qualquer ano fechado), `when I was younger`, `two weeks ago` (qualquer `… ago`), `in January 1975` | British Council, *Present perfect*; Cambridge, *Past simple or present perfect?* |
 | `since` + oração | depois de `since` cabe past simple **ou** present perfect: `They haven't received any junk mail since they moved house` / `… since they've moved house` | Cambridge, *Since* |
-| BrE x AmE | present perfect é **menos comum** em AmE; AmE usa past simple com `already`/`yet`/`just`. Sem número oficial de frequência — Cambridge e Oxford descrevem qualitativamente | Cambridge, *British and American English*; Oxford, *yet* (nota British/American) |
+| BrE x AmE | present perfect é **menos comum** em AmE; AmE usa past simple com `already`/`yet`/`just`. ⚠️ verificar: sem número oficial de frequência — Cambridge e Oxford descrevem qualitativamente | Cambridge, *British and American English*; Oxford, *yet* (nota British/American) |
 
 ## Frases prontas para o trabalho
 

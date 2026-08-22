@@ -73,7 +73,7 @@ Expressão que localiza a ação no tempo sem ligar duas orações: `at 14:00`, 
 **Reason / context use** → *uso para dar contexto ou razão*
 Uso do past continuous para explicar por que algo aconteceu (ou não), montando o cenário antes do
 fato principal — base das seções "Contributing factors" de um post-mortem.
-`I missed the war room; I was on a customer call.`
+`I missed the war room; I was taking a customer call.`
 
 **Repeated background event** → *evento de fundo repetido*
 Repetição tratada como cenário temporário, muitas vezes com `always`, `constantly`, `forever`.

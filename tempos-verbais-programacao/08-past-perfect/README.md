@@ -67,7 +67,7 @@ Todo post-mortem em inglês é uma narrativa com dois níveis de passado: o que 
 | **Past perfect simple x past perfect continuous (permanência)** | `She'd always lived with her parents.` | `She'd been living with her parents.` | A: soa mais permanente, sem duração definida. B: sugere situação temporária. | Cambridge, idem |
 | **Past perfect simple x past perfect continuous (completude)** | `The builders had put up the scaffolding.` | `The builders had been putting up the scaffolding when the roof fell in.` | A: ação completa. B: ação em curso/interrompida. | Cambridge, idem |
 | **Past perfect x present perfect** | `I'd been to five countries in Europe by 2001.` | `I've been to five countries in Europe.` | A: tempo até *então* (2001). B: tempo até *agora*. | Cambridge, *Past perfect simple* |
-| **Past perfect continuous x past continuous** | `The job had been retrying for six hours before anyone noticed.` | `The job was retrying when I opened the dashboard.` | A: duração acumulada até um ponto do passado. B: ação em andamento naquele ponto, sem carregar duração anterior. | Cambridge, *Past perfect continuous* / *Past continuous* |
+| **Past perfect continuous x past continuous** | `The job had been retrying for six hours before anyone noticed.` | `The job was retrying when I opened the dashboard.` | A: duração acumulada até um ponto do passado. B: ação em andamento naquele ponto, sem carregar duração anterior. | Cambridge, *Past perfect continuous* |
 
 ## Números e limites
 

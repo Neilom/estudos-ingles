@@ -190,8 +190,8 @@ Comentários:
 
 ## 10 — Traduções de referência
 
-**a)** `Error rate is dropping since the rollback, but memory usage is still climbing.`
-Duas tendências em curso → continuous (*change*). `is still climbing` mantém o foco no processo. Evite `memory usage still climbs`, que descreveria comportamento normal do sistema.
+**a)** `Error rate has been dropping since the rollback, but memory usage is still climbing.`
+Atenção à pegadinha do `since`: "desde" marca um ponto de origem que se estende até agora, e isso pede present perfect continuous, não present continuous (ver a pegadinha "desde com continuous" mais acima e o tópico 07). A segunda oração não tem marcador de origem, então fica no continuous mesmo: `is still climbing` mantém o foco no processo. Evite `memory usage still climbs`, que descreveria comportamento normal do sistema.
 
 **b)** `Are you still working on this branch, or can I rebase on top of it?`
 Interrogativa por inversão: auxiliar (`Are`) antes do sujeito (`you`). `You are still working on this branch?` só funciona como pergunta de confirmação na fala, com entonação; em texto, use a inversão.
